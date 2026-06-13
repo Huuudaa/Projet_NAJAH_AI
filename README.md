@@ -45,6 +45,8 @@
 
 **NAJAH-AI** est une plateforme d'apprentissage adaptatif intelligent conçue pour anticiper le décrochage universitaire en analysant des indicateurs comportementaux hebdomadaires des étudiants. Le système exploite trois axes complémentaires d'intelligence artificielle tout en garantissant une conformité native au **Règlement Général sur la Protection des Données (RGPD)**.
 
+https://youtu.be/JkB_KXUeX9g
+
 ### Problématique
 
 Le décrochage universitaire constitue un enjeu majeur pour les institutions d'enseignement supérieur. Les équipes pédagogiques, souvent confrontées à de grands effectifs, peinent à identifier les étudiants en difficulté avant que la situation ne devienne critique. NAJAH-AI répond à cette problématique en proposant un système automatisé, objectif et respectueux de la vie privée.
